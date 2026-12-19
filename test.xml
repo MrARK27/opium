@@ -2,6 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg"
      width="100%" height="100%"
      style="position:fixed;top:0;left:0;width:100%;height:100%;">
+  <title>New Tab</title>
   <foreignObject x="0" y="0" width="100%" height="100%">
     <body xmlns="http://www.w3.org/1999/xhtml"
           style="margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#000;">
