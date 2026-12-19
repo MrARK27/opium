@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="https://cdn.jsdelivr.net/gh/MrARK27/opium@main/test.xsl"?>
 <opium-test>
-  <description>XML document transformed into an HTML page that loads the remote HTML file.</description>
+  <purpose>Test how a browser handles XML served by jsDelivr.</purpose>
+  <rendering-test>Open test.svg to test SVG rendering with remote HTML loaded from jsDelivr.</rendering-test>
+  <html-source>https://cdn.jsdelivr.net/gh/MrARK27/opium@main/index.html</html-source>
+  <svg-test>https://cdn.jsdelivr.net/gh/MrARK27/opium@main/test.svg</svg-test>
 </opium-test>
