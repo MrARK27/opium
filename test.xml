@@ -6,12 +6,11 @@
      preserveAspectRatio="none"
      style="position:fixed;inset:0;width:100%;height:100%;background:#000;">
   <foreignObject x="0" y="0" width="100%" height="100%">
-    <xhtml:div style="width:100%;height:100%;margin:0;padding:0;overflow:hidden;">
+    <xhtml:div style="width:100%;height:100%;margin:0;padding:0;overflow:hidden;background:#000;">
       <xhtml:iframe
-        title="Opium HTML loaded from jsDelivr"
-        src="https://cdn.jsdelivr.net/gh/MrARK27/opium@main/index.html"
-        style="display:block;width:100%;height:100%;border:0;background:#000;"
-        referrerpolicy="no-referrer">
+        title="Opium SVG loaded from jsDelivr"
+        src="https://cdn.jsdelivr.net/gh/MrARK27/opium@main/test.svg"
+        style="display:block;width:100%;height:100%;border:0;background:#000;">
       </xhtml:iframe>
     </xhtml:div>
   </foreignObject>
