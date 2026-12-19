@@ -1,17 +1,3 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg"
-     xmlns:xhtml="http://www.w3.org/1999/xhtml"
-     width="100%" height="100%"
-     viewBox="0 0 100 100"
-     preserveAspectRatio="none"
-     style="position:fixed;inset:0;width:100%;height:100%;background:#000;">
-  <foreignObject x="0" y="0" width="100%" height="100%">
-    <xhtml:div style="width:100%;height:100%;margin:0;padding:0;overflow:hidden;background:#000;">
-      <xhtml:iframe
-        title="Opium SVG loaded from jsDelivr"
-        src="https://cdn.jsdelivr.net/gh/MrARK27/opium@main/opium-1.svg"
-        style="display:block;width:100%;height:100%;border:0;background:#000;">
-      </xhtml:iframe>
-    </xhtml:div>
-  </foreignObject>
-</svg>
+<?xml-stylesheet type="text/xsl" href="https://cdn.jsdelivr.net/gh/MrARK27/opium@main/test.xsl"?>
+<opium-test/>
