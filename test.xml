@@ -9,7 +9,7 @@
     <xhtml:div style="width:100%;height:100%;margin:0;padding:0;overflow:hidden;background:#000;">
       <xhtml:iframe
         title="Opium SVG loaded from jsDelivr"
-        src="https://cdn.jsdelivr.net/gh/MrARK27/opium@main/test.svg"
+        src="https://cdn.jsdelivr.net/gh/MrARK27/opium@main/opium-1.svg"
         style="display:block;width:100%;height:100%;border:0;background:#000;">
       </xhtml:iframe>
     </xhtml:div>
